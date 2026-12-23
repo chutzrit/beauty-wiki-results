@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>랩시카 미국 현지 런칭 캠페인 발표</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&display=swap">
+<style>
+
+/* ===========================================
+   THEME — 리넨 에디토리얼
+   제품 사진의 크림 벽·세이지 캡에 맞춘 밝은 바탕, 포인트 색은 테라코타 하나.
+   제목: 나눔명조 ExtraBold / 본문: IBM Plex Sans KR / 큰 숫자: Fraunces
+   =========================================== */
+:root {
+  --stage-bg: #F3EEE5; --paper: #F3EEE5; --card: #FBF8F2; --ink: #2A2722; --muted: #6E675C;
+  --accent: #B4533A; --line: #D9D0C2; --sage-ink: #3F5446; --taupe: #CFC3B0;
+  --chrome: #8A8275; --chrome-fill: rgba(243,238,229,.6); --chrome-line: rgba(138,130,117,.28); --chrome-hover: rgba(243,238,229,.95);
+  --font-title: 'Nanum Myeongjo', serif; --font-body: 'IBM Plex Sans KR', sans-serif; --font-num: 'Fraunces', serif;
+}
+body { font-family: var(--font-body); color: var(--ink); -webkit-font-smoothing: antialiased; }
+.src { max-width: 1440px; font-size: 16px; }
+
+/* 상태 꼬리표: 결정 · 검토용 · 미확정 · 제안(안) */
+.tag.t-decided  { background: var(--sage-ink); color: #F3EEE5; }
+.tag.t-review   { border: 1.5px solid #9A8B70; color: #6E5F45; }
+.tag.t-open     { border: 1.5px dashed #857C6E; color: #57514A; }
+.tag.t-proposal { border: 1.5px solid var(--ink); color: var(--ink); }
+.tag.sm { height: 28px; padding: 0 11px; font-size: 15px; }
+
+/* 큰 숫자 */
+.num { font-family: var(--font-num); font-weight: 600; color: var(--accent); letter-spacing: -0.03em;
+  font-variant-numeric: lining-nums; font-optical-sizing: auto; }
+
+/* 공통 머리: 제목 + 핵심 문구 */
+.hd { position: absolute; left: 96px; top: 84px; }
+.hd h2 { font: 800 74px/1.2 var(--font-title); letter-spacing: -0.02em; color: var(--ink); white-space: nowrap; }
+.lead { margin-top: 16px; font: 500 29px/1.35 var(--font-body); color: var(--muted); white-space: nowrap; }
+.lead b { color: var(--ink); font-weight: 600; }
+.lead .dot { margin: 0 14px; color: var(--line); }
+
+/* ================= 0. 표지 ================= */
+.s0 .left { position: absolute; left: 120px; top: 0; width: 760px; height: 1080px; }
+.s0 .eyebrow { position: absolute; top: 112px; left: 0; font: 600 20px/1 var(--font-body); letter-spacing: .32em; color: var(--muted); }
+.s0 .eyebrow::after { content: ''; display: inline-block; width: 80px; height: 1px; background: var(--muted); vertical-align: middle; margin-left: 22px; }
+.s0 h1 { position: absolute; top: 230px; left: 0; font: 800 106px/1.2 var(--font-title); color: var(--ink); letter-spacing: -0.02em; white-space: nowrap; }
+.s0 .key { position: absolute; top: 520px; left: 0; }
+.s0 .key .en { font: italic 400 66px/1 var(--font-num); color: var(--ink); letter-spacing: -0.01em; }
+.s0 .key .tag { margin-left: 18px; transform: translateY(-10px); }
+.s0 .key .year { display: flex; align-items: baseline; gap: 22px; margin-top: 30px; }
+.s0 .key .year .num { font-size: 150px; line-height: .9; }
+.s0 .key .year span { font: 500 36px/1.2 var(--font-body); color: var(--ink); }
+.s0 .info { position: absolute; left: 0; top: 862px; width: 720px; border-top: 1px solid var(--line); padding-top: 26px;
+  display: flex; gap: 40px; font: 400 21px/1.4 var(--font-body); color: var(--muted); }
+.s0 .info b { display: block; font-weight: 600; color: var(--ink); font-size: 22px; margin-bottom: 4px; }
+.s0 .photo { left: 960px; }
+.s0 .photo > img { object-position: 52% 50%; }
+.s0 .ring { position: absolute; left: 905px; top: 150px; width: 110px; height: 110px; border-radius: 50%; border: 1.5px solid var(--accent); }
+.s0 .ring::after { content: ''; position: absolute; left: 47px; top: 47px; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); }
+.cap { position: absolute; font: 500 19px/1 var(--font-body); color: var(--ink); letter-spacing: .02em; white-space: nowrap; }
+.cap::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid currentColor; margin-right: 12px; vertical-align: 1px; }
+.s0 .cap { left: 1000px; bottom: 96px; }
+
+/* ================= 1. 타깃 ================= */
+.s1 .photo { right: 640px; }
+.s1 .photo > img { object-position: 55% 40%; }
+.s1 .photo .fade { position: absolute; left: 0; right: 0; bottom: 0; height: 260px;
+  background: linear-gradient(to bottom, rgba(243,238,229,0), rgba(243,238,229,.82)); }
+.s1 .cap { left: 96px; top: 96px; color: #F7F2E8; text-shadow: 0 1px 8px rgba(0,0,0,.25); }
+.s1 .strip { position: absolute; left: 1344px; top: 96px; width: 500px; }
+.s1 .eyebrow { display: flex; align-items: center; gap: 14px; font: 600 20px/1 var(--font-body); color: var(--muted); letter-spacing: .04em; }
+.s1 h2 { margin-top: 26px; font: 800 56px/1.22 var(--font-title); letter-spacing: -0.02em; white-space: nowrap; }
+.s1 .lead { margin-top: 18px; font-size: 22px; white-space: normal; }
+.s1 .stats { position: absolute; left: 1344px; top: 400px; width: 500px; }
+.s1 .stat { height: 170px; border-top: 1px solid var(--line); padding-top: 20px; }
+.s1 .stat .num { display: block; font-size: 96px; line-height: 96px; height: 96px; }
+.s1 .stat p { margin-top: 10px; font: 500 24px/1.3 var(--font-body); color: var(--ink); white-space: nowrap; }
+.s1 .stat p small { margin-left: 10px; font-size: 18px; color: var(--muted); font-weight: 400; }
+.s1 .quote { position: absolute; left: 96px; top: 760px; padding: 28px 40px 30px 36px; background: rgba(251,248,242,.9);
+  border-left: 4px solid var(--accent); }
+.s1 .quote small { display: block; font: 500 18px/1 var(--font-body); color: var(--muted); margin-bottom: 14px; }
+.s1 .quote p { font: 700 38px/1.3 var(--font-title); color: var(--ink); white-space: nowrap; }
+
+/* ================= 2. 메시지 ================= */
+.s2 .photo > img { object-position: 49% 64%; transform: scale(1.75); transform-origin: 49% 64%; }
+.s2 .photo .veil { position: absolute; inset: 0;
+  background: radial-gradient(ellipse 60% 55% at 50% 38%, rgba(246,242,234,.82), rgba(243,238,229,.58)); }
+.s2 .cap { right: 96px; top: 100px; }
+.s2 .hd2 { position: absolute; left: 0; width: 1920px; top: 92px; text-align: center; }
+.s2 .hd2 h2 { font: 800 64px/1.2 var(--font-title); letter-spacing: -0.02em; }
+.s2 .copy { position: absolute; left: 0; width: 1920px; top: 255px; text-align: center; }
+.s2 .copy .en { font: italic 400 150px/1.05 var(--font-num); color: var(--ink); letter-spacing: -0.02em; }
+.s2 .copy .ko { margin-top: 26px; display: inline-flex; align-items: center; gap: 18px; font: 700 40px/1.3 var(--font-title); color: var(--ink); }
+.s2 .panel { position: absolute; top: 690px; bottom: calc(-1 * var(--by)); left: calc(-1 * var(--bx)); right: calc(-1 * var(--bx));
+  background: rgba(251,248,242,.84); border-top: 1px solid var(--line); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.s2 .pillars { position: absolute; left: 96px; top: 744px; width: 1728px; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 72px; }
+.s2 .pillar { border-left: 1px solid var(--line); padding-left: 32px; height: 190px; }
+.s2 .pillar .k { font: 500 22px/1 var(--font-num); color: var(--muted); }
+.s2 .pillar h3 { margin-top: 14px; height: 54px; font: 800 42px/54px var(--font-title); letter-spacing: -0.01em; }
+.s2 .pillar p { margin-top: 18px; height: 64px; display: flex; align-items: baseline; gap: 16px; font: 500 24px/1.35 var(--font-body); color: var(--ink); }
+.s2 .pillar p .num { font-size: 62px; line-height: 1; }
+
+/* ================= 3. 크리에이터 ================= */
+.s3 .groups { position: absolute; left: 110px; top: 296px; }
+.s3 .glabel { position: absolute; top: 0; height: 40px; display: flex; align-items: center; gap: 12px;
+  font: 700 22px/1 var(--font-body); border-bottom: 3px solid currentColor; padding-bottom: 10px; box-sizing: content-box; }
+.s3 .glabel.g-rec { color: var(--accent); }
+.s3 .glabel.g-alt { color: #7D6D52; }
+.s3 .glabel.g-out { color: #A69C8D; }
+.s3 .card { position: absolute; top: 356px; width: 300px; height: 520px; }
+.s3 .card .ph { position: absolute; inset: 0; overflow: hidden; border-radius: 6px; border: 3px solid; }
+.s3 .card .ph img { width: 100%; height: 100%; object-fit: cover; display: block; max-width: none; max-height: none; }
+.s3 .card.g-rec .ph { border-color: var(--accent); }
+.s3 .card.g-alt .ph { border-color: #8C7B5E; }
+.s3 .card.g-out .ph { border-color: #C9BFB0; }
+.s3 .card.g-out .ph img { filter: grayscale(.7) contrast(.9); opacity: .55; }
+.s3 .card .band { position: absolute; left: 3px; right: 3px; bottom: 3px; height: 218px; padding: 18px 20px 0;
+  background: rgba(251,248,242,.93); border-radius: 0 0 3px 3px; }
+.s3 .card.g-out .band { background: rgba(243,238,229,.95); color: #77706A; }
+.s3 .nm { display: flex; align-items: baseline; gap: 12px; height: 44px; }
+.s3 .nm b { font: 600 40px/1 var(--font-num); }
+.s3 .nm span { font: 600 19px/1 var(--font-body); }
+.s3 .kv { margin-top: 12px; display: grid; grid-template-columns: 1.15fr .95fr .9fr; height: 70px; border-top: 1px solid var(--line); padding-top: 12px; }
+.s3 .kv div { font: 400 15px/1 var(--font-body); color: var(--muted); }
+.s3 .kv div b { display: block; margin-bottom: 8px; font: 600 28px/1 var(--font-num); color: var(--ink); letter-spacing: -0.02em; }
+.s3 .card.g-out .kv div b { color: #77706A; }
+.s3 .why { margin-top: 6px; border-top: 1px solid var(--line); padding-top: 12px; font: 600 18px/1.3 var(--font-body); }
+.s3 .card.g-rec .why { color: var(--accent); }
+.s3 .cost { position: absolute; left: 110px; top: 912px; width: 1700px; height: 66px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; gap: 22px; font: 500 22px/1 var(--font-body); color: var(--ink); white-space: nowrap; }
+.s3 .cost .num { font-size: 40px; }
+.s3 .cost .vs { color: var(--muted); font-size: 20px; }
+.s3 .cost .sep { width: 1px; height: 28px; background: var(--line); margin: 0 6px; }
+.s3 .cost b { font-family: var(--font-num); font-weight: 600; font-size: 30px; }
+
+/* ================= 4. 릴레이 ================= */
+.s4 .status { position: absolute; right: 96px; top: 112px; display: flex; gap: 26px; }
+.s4 .status > span { display: inline-flex; align-items: center; gap: 10px; font: 500 19px/1 var(--font-body); color: var(--muted); }
+.s4 .col { position: absolute; top: 300px; width: 500px; }
+.s4 .col .ph { width: 500px; height: 330px; overflow: hidden; border-radius: 6px; }
+.s4 .col .ph img { width: 100%; height: 100%; object-fit: cover; display: block; max-width: none; max-height: none; }
+.s4 .col .tx { position: absolute; top: 362px; left: 0; width: 500px; border-top: 1px solid var(--ink); padding-top: 22px; }
+.s4 .when { display: flex; align-items: baseline; gap: 18px; height: 78px; }
+.s4 .when .num { font-size: 72px; line-height: 1; }
+.s4 .when span { font: 500 22px/1 var(--font-body); color: var(--muted); }
+.s4 .what { margin-top: 14px; font: 700 30px/1.3 var(--font-title); color: var(--ink); white-space: nowrap; }
+.s4 .arrow { position: absolute; top: 432px; width: 114px; height: 60px; display: grid; place-items: center; }
+.s4 .arrow svg { width: 56px; height: 24px; stroke: var(--ink); stroke-width: 1.6; fill: none; max-width: none; }
+.s4 .relay { position: absolute; left: 96px; top: 880px; width: 1728px; height: 76px; padding: 0 34px; background: #EAE3D6; border-radius: 6px;
+  display: flex; align-items: center; gap: 26px; font: 500 22px/1 var(--font-body); color: var(--ink); white-space: nowrap; }
+.s4 .relay strong { font-weight: 700; }
+.s4 .relay i { width: 1px; height: 26px; background: #CBBFAD; }
+
+/* ================= 5. 채널 ================= */
+.s5 .ch { position: absolute; top: 290px; width: 396px; height: 640px; padding: 34px 34px 0; border-radius: 8px;
+  background: var(--card); border: 1px solid var(--line); overflow: hidden; }
+.s5 .ch.dash { background: transparent; border: 2px dashed #A79C8B; }
+.s5 .ch.pop { background: linear-gradient(to bottom, rgba(251,248,242,.5) 0%, rgba(251,248,242,.9) 30%, rgba(251,248,242,.95) 100%); border-color: rgba(42,39,34,.18); }
+.s5 .popph { position: absolute; top: 290px; left: 984px; width: 396px; height: 640px; overflow: hidden; border-radius: 8px; }
+.s5 .popph img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 40%; display: block; max-width: none; max-height: none; }
+.s5 .r1 { height: 24px; font: 600 19px/24px var(--font-body); color: var(--muted); white-space: nowrap; }
+.s5 .r2 { height: 56px; margin-top: 8px; font: 800 44px/56px var(--font-title); color: var(--ink); }
+.s5 .r3 { height: 120px; margin-top: 18px; border-top: 1px solid var(--line); padding-top: 14px; }
+.s5 .r3 .num { font-size: 96px; line-height: 1; }
+.s5 .r4 { height: 30px; font: 500 20px/30px var(--font-body); color: var(--ink); white-space: nowrap; }
+.s5 .r5 { height: 96px; margin-top: 20px; border-top: 1px solid var(--line); padding-top: 16px; font: 400 20px/1.45 var(--font-body); color: var(--ink); }
+.s5 .r6 { height: 86px; margin-top: 10px; border-top: 1px solid var(--line); padding-top: 14px; }
+.s5 .r6 small { display: block; font: 500 16px/1 var(--font-body); color: var(--muted); margin-bottom: 10px; }
+.s5 .r6 div { display: flex; align-items: center; gap: 12px; font: 600 30px/1 var(--font-num); color: var(--ink); white-space: nowrap; }
+.s5 .r6 div em { font: 400 19px/1 var(--font-body); font-style: normal; color: var(--muted); }
+.s5 .r7 { margin-top: 10px; border-top: 1px solid var(--line); padding-top: 16px; display: flex; align-items: center; gap: 12px;
+  font: 400 17px/1.3 var(--font-body); color: var(--muted); }
+
+/* ================= 6. 예산·일정 ================= */
+.s6 .total { position: absolute; left: 96px; top: 290px; width: 760px; }
+.s6 .total .num { display: block; font-size: 236px; line-height: .9; }
+.s6 .total p { margin-top: 26px; display: flex; align-items: center; gap: 14px; font: 500 24px/1.3 var(--font-body); color: var(--ink); }
+.s6 .bars { position: absolute; left: 960px; top: 296px; width: 864px; }
+.s6 .bars .bh { display: flex; align-items: center; gap: 12px; height: 30px; font: 500 19px/1 var(--font-body); color: var(--muted); margin-bottom: 18px; }
+.s6 .bar { display: grid; grid-template-columns: 190px 1fr; align-items: center; height: 60px; }
+.s6 .bar span { font: 500 22px/1 var(--font-body); color: var(--ink); }
+.s6 .bar .tr { display: flex; align-items: center; gap: 18px; }
+.s6 .bar i { display: block; height: 26px; background: var(--taupe); border-radius: 2px; }
+.s6 .bar.hi i { background: var(--accent); }
+.s6 .bar b { font: 600 32px/1 var(--font-num); color: var(--ink); letter-spacing: -0.02em; }
+.s6 .bar.hi b { color: var(--accent); }
+.s6 .tl { position: absolute; left: 96px; top: 690px; width: 1728px; height: 280px; }
+.s6 .track { position: absolute; left: 0; right: 0; top: 96px; height: 2px; background: var(--line); }
+.s6 .tc { position: absolute; top: 0; height: 280px; padding-right: 14px; }
+.s6 .tc .t1 { height: 76px; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 12px;
+  font: 700 23px/1.2 var(--font-body); color: var(--ink); white-space: nowrap; }
+.s6 .tc .t1 .num { font-size: 40px; line-height: 1; }
+.s6 .tc .t1 .num small { font-size: 26px; color: var(--muted); font-weight: 400; font-style: italic; margin: 0 6px; }
+.s6 .tc .mk { position: relative; height: 40px; }
+.s6 .tc .mk::before { content: ''; position: absolute; }
+.s6 .tc.ph .mk::before { left: 0; right: 10px; top: 16px; height: 9px; background: var(--ink); border-radius: 1px; }
+.s6 .tc.ms .mk::before { left: 2px; top: 11px; width: 18px; height: 18px; background: var(--paper); border: 2px solid var(--ink); transform: rotate(45deg); }
+.s6 .tc.cp .mk::before { left: 0; top: 9px; width: 22px; height: 22px; border-radius: 50%; background: var(--accent); }
+.s6 .tc.cp.d .mk::before { width: 26px; height: 26px; top: 7px; background: var(--paper); border: 3px solid var(--accent); }
+.s6 .tc .t2 { margin-top: 12px; font: 400 19px/1.4 var(--font-body); color: var(--muted); }
+.s6 .tc .t2 b { display: block; font-weight: 600; color: var(--ink); font-size: 21px; margin-bottom: 4px; }
+.s6 .tc .t2 .tag { margin-top: 10px; }
+.s6 .tc.ms .t1 { color: var(--muted); font-weight: 600; font-size: 21px; }
+
+/* ================= 7. 결정 요청 ================= */
+.s7 .hd h2 { font-size: 104px; line-height: 1.15; color: var(--accent); }
+.s7 .dc { position: absolute; top: 310px; width: 544px; height: 390px; padding: 30px 36px 0; background: var(--card);
+  border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 6px; }
+.s7 .dc .who { height: 44px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line);
+  padding-bottom: 14px; box-sizing: content-box; font: 600 20px/1 var(--font-body); color: var(--muted); }
+.s7 .dc .num { display: block; margin-top: 40px; height: 84px; font-size: 72px; line-height: 84px; white-space: nowrap; }
+.s7 .dc .num small { font-size: 36px; font-style: italic; font-weight: 400; color: var(--muted); margin: 0 10px; letter-spacing: 0; }
+.s7 .dc h3 { margin-top: 30px; font: 800 34px/1.3 var(--font-title); color: var(--ink); white-space: nowrap; }
+.s7 .dc p { margin-top: 12px; font: 400 20px/1.4 var(--font-body); color: var(--muted); }
+.s7 .issues { position: absolute; left: 96px; top: 744px; width: 1728px; }
+.s7 .issues h4 { display: flex; align-items: center; gap: 14px; font: 800 28px/1 var(--font-title); color: var(--ink); }
+.s7 .issues ul { list-style: none; margin-top: 20px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 72px; row-gap: 14px;
+  border-top: 1px solid var(--line); padding-top: 20px; }
+.s7 .issues li { font: 400 21px/1.4 var(--font-body); color: var(--ink); white-space: nowrap; padding-left: 22px; position: relative; }
+.s7 .issues li::before { content: ''; position: absolute; left: 0; top: 12px; width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--muted); }
+.s7 .issues li b { font-weight: 600; margin-right: 10px; }
+
+
+/* ===========================================
+   VIEWPORT BASE (frontend-slides viewport-base.css 전체)
+   =========================================== */
+/* ===========================================
+   FIXED 16:9 STAGE: MANDATORY BASE STYLES
+   Include this ENTIRE file in every presentation.
+   Slides are authored at 1920×1080 and scaled as a whole.
+   =========================================== */
+
+/* 1. Lock the browser viewport */
+html,
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 2. Full-window deck viewport */
+.deck-viewport {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    background: var(--stage-bg, #000);
+}
+
+/* 3. Fixed 16:9 design canvas.
+   JavaScript sets transform: translate(...) scale(...). */
+.deck-stage {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    transform-origin: 0 0;
+    background: var(--slide-bg, #fff);
+}
+
+/* 4. Slides stack inside the fixed stage.
+   Content must be laid out at 1920×1080, not reflowed per device. */
+.slide {
+    position: absolute;
+    inset: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    background: var(--slide-bg, #fff);
+}
+
+.slide.active,
+.slide.visible {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    z-index: 1;
+}
+
+/* 5. Keep media inside authored slide bounds */
+img,
+video,
+canvas,
+svg {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* 6. Presentation chrome stays outside the slide design system */
+.deck-controls {
+    position: fixed;
+    left: 50%;
+    bottom: 22px;
+    transform: translateX(-50%);
+    z-index: 1000;
+}
+
+/* 7. Print one fixed-size slide per page */
+@media print {
+    html,
+    body {
+        width: 1920px;
+        height: auto;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-viewport {
+        position: static;
+        overflow: visible;
+        background: #fff;
+    }
+
+    .deck-stage {
+        position: static;
+        width: auto;
+        height: auto;
+        transform: none !important;
+        background: none;
+    }
+
+    .slide {
+        position: relative;
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        pointer-events: auto !important;
+        width: 1920px;
+        height: 1080px;
+        break-after: page;
+        page-break-after: always;
+    }
+
+    .slide:last-child {
+        break-after: auto;
+        page-break-after: auto;
+    }
+
+    .deck-controls {
+        display: none !important;
+    }
+}
+
+/* 8. Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.2s !important;
+    }
+}
+
+
+/* ===========================================
+   ENGINE OVERRIDES — BLEED + CONTENT STAGE
+   콘텐츠는 1920×1080 무대 안에, 배경·풀블리드 이미지는 창 끝까지.
+   JS가 무대 바깥 여백(--bx, --by: 무대 px 단위)을 계산해 넣는다.
+   =========================================== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --bx: 0px; --by: 0px; }
+.deck-stage, .slide { overflow: visible; background: transparent; }
+.deck-viewport { background: var(--stage-bg); }
+
+/* 창 끝까지 닿는 레이어. top은 등장 이동 거리만큼 더 위로 늘려 틈이 보이지 않게 한다 */
+.bleed { position: absolute; overflow: hidden;
+  top: calc(-1 * var(--by) - 40px); bottom: calc(-1 * var(--by)); }
+.bleed.to-left  { left:  calc(-1 * var(--bx)); }
+.bleed.to-right { right: calc(-1 * var(--bx)); }
+.bleed > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; max-width: none; max-height: none; }
+
+/* ===========================================
+   REVEAL — 제목 → 핵심 문구 → 이미지 → 본문
+   data-step 순서대로 JS가 --delay를 넣는다. 아래에서 살짝 올라오며 서서히.
+   확대·축소·튐 없음. 출처(.src)와 장 번호는 data-step이 없어 처음부터 보인다.
+   =========================================== */
+[data-step] { opacity: 0; }
+.slide.visible [data-step] {
+  animation: rise 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) var(--delay, 0s) both;
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .slide.visible [data-step] { animation-delay: 0s !important; }
+}
+
+/* ===========================================
+   DECK CHROME — 출처 한 줄(왼쪽 아래) · 넘김 버튼 · 장 번호 · 전체 화면(오른쪽 아래)
+   =========================================== */
+.src { position: absolute; left: 96px; bottom: 40px; max-width: 1180px;
+  font: 400 17px/1.4 var(--font-body); color: var(--chrome); letter-spacing: 0;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; z-index: 5; }
+.chrome { position: absolute; right: 72px; bottom: 30px; z-index: 20;
+  display: flex; align-items: center; gap: 10px; }
+.chrome button { width: 44px; height: 44px; border-radius: 12px; cursor: pointer;
+  display: grid; place-items: center; background: var(--chrome-fill);
+  border: 1px solid var(--chrome-line); color: var(--chrome);
+  transition: background .2s ease, color .2s ease, opacity .2s ease; }
+.chrome button:hover { background: var(--chrome-hover); color: var(--ink); }
+.chrome button:disabled { opacity: .35; cursor: default; }
+.chrome button:focus-visible { outline: 2px solid var(--chrome); outline-offset: 2px; }
+.chrome svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.page-no { font: 500 18px/1 var(--font-body); color: var(--chrome); letter-spacing: .04em;
+  min-width: 78px; text-align: center; font-variant-numeric: tabular-nums; }
+.fs-btn { margin-left: 2px; }
+.fs-btn .ic-exit { display: none; }
+.is-fs .fs-btn .ic-enter { display: none; }
+.is-fs .fs-btn .ic-exit { display: block; }
+
+/* 상태 꼬리표 */
+.tag { display: inline-flex; align-items: center; height: 34px; padding: 0 14px;
+  border-radius: 999px; font: 600 17px/1 var(--font-body); letter-spacing: 0;
+  white-space: nowrap; vertical-align: middle; }
+
+</style>
+</head>
+<body>
+<div class="deck-viewport">
+<main class="deck-stage" id="deckStage">
+
+<!-- 0. 표지 — 좌우 5:5, 오른쪽 사진은 창 오른쪽·위·아래 끝까지 -->
+<section class="slide s0 active">
+  <div class="bleed to-right photo" data-step="3"><img src="images/제품 라인업 촬영컷.png" alt="LABCICA 라벨 반투명 용기 3개와 세이지 그린 캡"></div>
+  <div class="ring" data-step="3"></div>
+  <div class="cap" data-step="3">LABCICA 진정 라인</div>
+  <div class="left">
+    <div class="eyebrow" data-step="1">LABCICA</div>
+    <h1 data-step="1">보이는 진정,<br>랩시카 미국 런칭</h1>
+    <div class="key" data-step="2">
+      <span class="en">See the Calm</span><span class="tag t-proposal">제안(안)</span>
+      <div class="year"><b class="num">2026</b><span>미국 첫 출시</span></div>
+    </div>
+    <div class="info" data-step="4">
+      <div><b>글로벌마케팅팀</b>발표</div>
+      <div><b>본부장 · 현지 대행사</b>보고</div>
+      <div><b>2026-04-27</b>자료 기준일</div>
+    </div>
+  </div>
+  <div class="src">출처  랩시카 · 2026-03-16 본부장 메일 - 진출 검토 지시</div>
+</section>
+<!-- 1. 타깃 — 사진 왼쪽 2/3 풀블리드, 오른쪽 1/3 세로 띠에 큰 숫자 3개 -->
+<section class="slide s1">
+  <div class="bleed to-left photo" data-step="3"><img src="images/타깃 고객 장면.png" alt="밤 침실에서 볼을 만지며 스마트폰으로 스킨케어 영상을 보는 젊은 여성"><div class="fade"></div></div>
+  <div class="cap" data-step="3">타깃 고객 장면</div>
+  <div class="strip">
+    <div class="eyebrow" data-step="1">타깃 고객 <span class="tag sm t-decided">결정</span></div>
+    <h2 data-step="1">밤의 숏폼 속<br>민감 피부 20~34세</h2>
+    <p class="lead" data-step="2">민감 피부 58% · 숏폼 47% · 마켓플레이스 68%</p>
+  </div>
+  <div class="stats">
+    <div class="stat" data-step="4"><b class="num">58%</b><p>스스로 민감 피부</p></div>
+    <div class="stat" data-step="4"><b class="num">47%</b><p>새 스킨케어 정보는 숏폼에서<small>복수 응답</small></p></div>
+    <div class="stat" data-step="4"><b class="num">68%</b><p>온라인 마켓플레이스에서 구매</p></div>
+  </div>
+  <div class="quote" data-step="4"><small>설문 주관식</small><p>“붉어짐이 가라앉는 게 바로 보이는 제품”</p></div>
+  <div class="src">출처  2026-03-30 현지 소비자 설문 결과(미국 거주 20~34세 500명) · 2026-03-23 타깃·라인업 회의록 · 타깃 고객</div>
+</section>
+<!-- 2. 메시지 — 제품 사진 풀블리드(스포이트 병 확대, 밝게) + 대형 카피 + 근거 3기둥 -->
+<section class="slide s2">
+  <div class="bleed to-left to-right photo" data-step="3"><img src="images/제품 라인업 촬영컷.png" alt="LABCICA 스포이트 병을 확대한 제품 사진"><div class="veil"></div></div>
+  <div class="cap" data-step="3">LABCICA</div>
+  <div class="hd2"><h2 data-step="1">눈에 보이는 진정, 짧은 성분표</h2></div>
+  <div class="copy" data-step="2">
+    <div class="en">Calm you can see.</div>
+    <div class="ko">붉어짐이 가라앉는 게 보이는 진정 <span class="tag t-proposal">제안(안)</span></div>
+  </div>
+  <div class="panel" data-step="4"></div>
+  <div class="pillars">
+    <div class="pillar" data-step="4"><div class="k">01</div><h3>보이는 진정</h3><p>“붉어짐이 가라앉는 게 바로 보이는 제품”</p></div>
+    <div class="pillar" data-step="4"><div class="k">02</div><h3>짧은 성분표</h3><p>“성분표가 짧고 이해하기 쉬웠으면”</p></div>
+    <div class="pillar" data-step="4"><div class="k">03</div><h3>비건</h3><p><b class="num">62%</b>비건·클린 표시 보고 구매 고려</p></div>
+  </div>
+  <div class="src">출처  2026-03-30 현지 소비자 설문 결과 · 인플루언서 대행사 제안서 · 미국 스킨케어 시장 조사 보고서 · 성분·라벨 규정</div>
+</section>
+<!-- 3. 크리에이터 — 같은 크기 세로 카드 5장, 묶음 이름표·테두리 색으로 구분 -->
+<section class="slide s3">
+  <div class="hd"><h2 data-step="1">중소형 크리에이터 3인 조합</h2><p class="lead" data-step="2"><b>타깃 일치 A</b><span class="dot">·</span><b>성분 신뢰 D</b><span class="dot">·</span><b>LA 연계 E</b></p></div>
+  <div class="groups">
+    <div class="glabel g-rec" style="left:0;width:956px" data-step="4">추천 조합 <span class="tag sm t-proposal">제안(안)</span></div>
+    <div class="glabel g-alt" style="left:1028px;width:300px" data-step="4">대안</div>
+    <div class="glabel g-out" style="left:1400px;width:300px" data-step="4">조합 제외</div>
+  </div>
+  <div style="position:absolute;left:110px;top:0">
+    <div class="card g-rec" style="left:0px" data-step="4">
+      <div class="ph"><img src="images/크리에이터 A 프로필.png" alt="크리에이터 A 프로필 사진" style="object-position:42% 50%"></div>
+      <div class="band">
+        <div class="nm"><b>A</b><span>민감 피부 루틴</span></div>
+        <div class="kv"><div><b>82만</b>팔로워</div><div><b>4.1%</b>참여율</div><div><b>$18K</b>1건 비용</div></div>
+        <div class="why">타깃 일치</div>
+      </div>
+    </div>
+    <div class="card g-rec" style="left:328px" data-step="4">
+      <div class="ph"><img src="images/크리에이터 D 프로필.png" alt="크리에이터 D 프로필 사진" style="object-position:53% 50%"></div>
+      <div class="band">
+        <div class="nm"><b>D</b><span>성분 분석</span></div>
+        <div class="kv"><div><b>18만</b>팔로워</div><div><b>8.5%</b>참여율</div><div><b>$6K</b>1건 비용</div></div>
+        <div class="why">성분 신뢰</div>
+      </div>
+    </div>
+    <div class="card g-rec" style="left:656px" data-step="4">
+      <div class="ph"><img src="images/크리에이터 E 프로필.png" alt="크리에이터 E 프로필 사진" style="object-position:50% 50%"></div>
+      <div class="band">
+        <div class="nm"><b>E</b><span>LA 라이프스타일</span></div>
+        <div class="kv"><div><b>60만</b>팔로워</div><div><b>3.4%</b>참여율</div><div><b>$14K</b>1건 비용</div></div>
+        <div class="why">LA 연계</div>
+      </div>
+    </div>
+    <div class="card g-alt" style="left:1028px" data-step="4">
+      <div class="ph"><img src="images/크리에이터 C 프로필.png" alt="크리에이터 C 프로필 사진" style="object-position:50% 50%"></div>
+      <div class="band">
+        <div class="nm"><b>C</b><span>K-뷰티 리뷰</span></div>
+        <div class="kv"><div><b>120만</b>팔로워</div><div><b>2.2%</b>참여율</div><div><b>$26K</b>1건 비용</div></div>
+        <div class="why">도달 크나 참여율 낮고 타깃 넓음</div>
+      </div>
+    </div>
+    <div class="card g-out" style="left:1400px" data-step="4">
+      <div class="ph"><img src="images/크리에이터 B 프로필.png" alt="크리에이터 B 프로필 사진" style="object-position:56% 50%"></div>
+      <div class="band">
+        <div class="nm"><b>B</b><span>남성 스킨케어</span></div>
+        <div class="kv"><div><b>45만</b>팔로워</div><div><b>6.3%</b>참여율</div><div><b>$11K</b>1건 비용</div></div>
+        <div class="why">추천·대안 조합 밖</div>
+      </div>
+    </div>
+  </div>
+  <div class="cost" data-step="4">
+    <span>A+D+E 1건씩</span><b class="num">$38K</b><span class="vs">vs</span><span>C 단독</span><b>$26K</b>
+    <span class="sep"></span><span>배분안 인플루언서</span><b>$120K</b><span class="tag sm t-review">검토용</span>
+    <span class="sep"></span><span>최종 선정</span><span class="tag sm t-open">미확정</span>
+  </div>
+  <div class="src">출처  인플루언서 후보 비교 · 인플루언서 대행사 제안서 · 마케팅 예산 · 조합 비용은 콘텐츠 1건씩 합산</div>
+</section>
+<!-- 4. 릴레이 — 가로 3단 사진 스텝 + 하단 리뷰 체험단 연계 띠 -->
+<section class="slide s4">
+  <div class="hd"><h2 data-step="1">출시 전후 3단계 숏폼 릴레이</h2><p class="lead" data-step="2"><b>티저</b> → <b>루틴 영상</b> → <b>팝업 방문</b></p></div>
+  <div class="status" data-step="2">
+    <span>숏폼·인플루언서 + 리뷰 체험단 <span class="tag sm t-decided">결정</span></span>
+    <span>콘텐츠 흐름 <span class="tag sm t-proposal">제안(안)</span></span>
+    <span>출시일 D <span class="tag sm t-open">미확정</span></span>
+  </div>
+  
+  <div class="col" style="left:96px" data-step="4">
+    <div class="ph"><img src="images/제품 라인업 촬영컷.png" alt="LABCICA 제품 라인업" style="object-position:50% 55%"></div>
+    <div class="tx"><div class="when"><b class="num">D-14</b><span>출시 2주 전</span></div><div class="what">제품 발송 · 티저 숏폼</div></div>
+  </div>
+  <div class="col" style="left:710px" data-step="4">
+    <div class="ph"><img src="images/크리에이터 A 프로필.png" alt="욕실에서 바르며 촬영하는 크리에이터 A" style="object-position:50% 42%"></div>
+    <div class="tx"><div class="when"><b class="num">D</b><span>출시 주</span></div><div class="what">루틴 영상 공개 · A·D</div></div>
+  </div>
+  <div class="col" style="left:1324px" data-step="4">
+    <div class="ph"><img src="images/크리에이터 E 프로필.png" alt="야자수 거리 카페의 크리에이터 E" style="object-position:50% 45%"></div>
+    <div class="tx"><div class="when"><b class="num">D+14</b><span>팝업 기간</span></div><div class="what">E 팝업 방문 영상 · 오픈 행사</div></div>
+  </div>
+  <div class="arrow" style="left:596px" data-step="4"><svg viewBox="0 0 56 24"><path d="M2 12h50M42 3l10 9-10 9"/></svg></div>
+  <div class="arrow" style="left:1210px" data-step="4"><svg viewBox="0 0 56 24"><path d="M2 12h50M42 3l10 9-10 9"/></svg></div>
+  <div class="relay" data-step="4">
+    <strong>출시 주 리뷰 체험단 연계</strong><i></i>
+    <span>마켓플레이스 체험단 제품 <strong>30개</strong> 무상</span><i></i>
+    <span>리뷰 <strong>50건</strong> 미만 신규 제품은 구매 전환 낮음</span>
+  </div>
+  <div class="src">출처  인플루언서 대행사 제안서 · LA 팝업 · 온라인 마켓플레이스 · 미국 스킨케어 시장 조사 보고서 · 2026-04-06 가격·채널 회의록</div>
+</section>
+<!-- 5. 채널 — 같은 기준 카드 4장: 역할 → 큰 숫자 → 핵심 조건 → 예산 → 상태 -->
+<section class="slide s5">
+  <div class="hd"><h2 data-step="1">마켓플레이스 중심, 팝업 체험 보완</h2><p class="lead" data-step="2"><b>구매 68%</b><span class="dot">·</span><b>체험 33%</b><span class="dot">·</span><b>편집숍은 3개월 뒤</b></p></div>
+  
+  <div class="ch " style="left:96px" data-step="4">
+    <div class="r1">온라인 마켓플레이스</div>
+    <div class="r2">구매</div>
+    <div class="r3"><b class="num">68%</b></div>
+    <div class="r4">마켓플레이스에서 구매</div>
+    <div class="r5">수수료 15% · 체험단 30개 무상<br>검색 광고 클릭당 과금</div>
+    <div class="r6"><small>마켓플레이스 광고</small><div>$30K<span class="tag sm t-review">검토용</span></div></div>
+    <div class="r7"><span class="tag sm t-decided">결정</span><span>2026-04-06 첫 채널</span></div>
+  </div>
+  <div class="ch " style="left:540px" data-step="4">
+    <div class="r1">숏폼 · 인플루언서</div>
+    <div class="r2">인지</div>
+    <div class="r3"><b class="num">47%</b></div>
+    <div class="r4">숏폼으로 정보 탐색</div>
+    <div class="r5">크리에이터 A·D·E<br>출시 전후 숏폼 릴레이</div>
+    <div class="r6"><small>인플루언서 + 숏폼 광고</small><div>$120K + $80K<span class="tag sm t-review">검토용</span></div></div>
+    <div class="r7"><span class="tag sm t-decided">결정</span><span>2026-04-06 캠페인 중심</span></div>
+  </div>
+  <div class="popph" data-step="4"><img src="images/LA 팝업 공간 시안.png" alt="세이지 그린 벽과 둥근 거울, 나무 카운터에서 손등에 발라 보는 방문객"></div>
+  <div class="ch pop" style="left:984px" data-step="4" data-gap="0">
+    <div class="r1">LA 팝업</div>
+    <div class="r2">체험</div>
+    <div class="r3"><b class="num">33%</b></div>
+    <div class="r4">매장에서 써 보고 구매</div>
+    <div class="r5">10일 · 목표 6,000명(하루 600명)<br>체험존 3개</div>
+    <div class="r6"><small>팝업 운영</small><div>$70K<span class="tag sm t-review">검토용</span></div></div>
+    <div class="r7"><span class="tag sm t-decided">결정</span><span>2026-04-21 · 예산 확정 전제</span></div>
+  </div>
+  <div class="ch dash" style="left:1428px" data-step="4">
+    <div class="r1">뷰티 편집숍 체인</div>
+    <div class="r2">확장</div>
+    <div class="r3"><b class="num">40개</b></div>
+    <div class="r4">매장 · 3개월 테스트 제안</div>
+    <div class="r5">유통 마진 45%<br>세럼 $28 이상 요구</div>
+    <div class="r6"><small>예산</small><div><em>배분안에 없음</em></div></div>
+    <div class="r7"><span class="tag sm t-open">미확정</span><span>온라인 3개월 실적 후 결정</span></div>
+  </div>
+  <div class="src">출처  2026-03-30 현지 소비자 설문 결과 · 온라인 마켓플레이스 · 마케팅 예산 · LA 팝업 · 뷰티 편집숍 체인 · 판매 채널</div>
+</section>
+<!-- 6. 예산·일정 — 위: 총액 + 배분 막대 / 아래: 생산·선적 고정 구간 → 출시일 D 기준 상대 일정 -->
+<section class="slide s6">
+  <div class="hd"><h2 data-step="1">검토 예산 $300K와 출시 연동 일정</h2><p class="lead" data-step="2"><b>$120K 인플루언서</b><span class="dot">·</span><b>D-14 티저</b><span class="dot">·</span><b>D+14 팝업</b></p></div>
+  <div class="total" data-step="4"><b class="num">$300K</b><p>1년차 마케팅 예산 범위 <span class="tag sm t-review">검토용</span></p></div>
+  <div class="bars"><div class="bh" data-step="4">2026-04-21 배분안 <span class="tag sm t-review">검토용</span></div><div class="bar hi" data-step="4"><span>인플루언서</span><div class="tr"><i style="width:552px"></i><b>$120K</b></div></div><div class="bar" data-step="4"><span>숏폼 광고</span><div class="tr"><i style="width:368px"></i><b>$80K</b></div></div><div class="bar" data-step="4"><span>LA 팝업</span><div class="tr"><i style="width:322px"></i><b>$70K</b></div></div><div class="bar" data-step="4"><span>마켓플레이스 광고</span><div class="tr"><i style="width:138px"></i><b>$30K</b></div></div></div>
+  <div class="tl"><div class="track" data-step="4"></div><div class="tc ms" style="left:0px;width:196px" data-step="4"><div class="t1">5월 본부 회의</div><div class="mk"></div><div class="t2">출시일 확정 예정</div></div><div class="tc ph" style="left:196px;width:216px" data-step="4"><div class="t1">생산</div><div class="mk"></div><div class="t2"><b>6/1–7/10</b></div></div><div class="tc ms" style="left:412px;width:196px" data-step="4"><div class="t1">6월 경영회의</div><div class="mk"></div><div class="t2">예산 확정 예정</div></div><div class="tc ph" style="left:608px;width:216px" data-step="4"><div class="t1">해상 운송</div><div class="mk"></div><div class="t2"><b>7/13–8/14</b></div></div><div class="tc ph" style="left:824px;width:196px" data-step="4"><div class="t1">통관·입고</div><div class="mk"></div><div class="t2"><b>~8/21</b></div></div><div class="tc cp" style="left:1020px;width:206px" data-step="4"><div class="t1"><b class="num">D-14</b></div><div class="mk"></div><div class="t2"><b>제품 발송 · 티저</b></div></div><div class="tc cp d" style="left:1226px;width:286px" data-step="4"><div class="t1"><b class="num">9/15<small>vs</small>10/6</b></div><div class="mk"></div><div class="t2"><b>출시일 D</b><span class="tag sm t-open">미확정</span></div></div><div class="tc cp" style="left:1512px;width:216px" data-step="4"><div class="t1"><b class="num">D+14</b></div><div class="mk"></div><div class="t2"><b>팝업 10일</b>10/6안이면 10/20부터</div></div></div>
+  <div class="src">출처  2026-03-16 본부장 메일 - 진출 검토 지시 · 마케팅 예산 · 출시 일정(2026-04-27 재조정안) · LA 팝업</div>
+</section>
+<!-- 7. 결정 요청 — 가장 큰 결정 요청 문장 + 같은 크기 숫자 카드 3장(하나씩 차례로 등장) + 남은 쟁점 -->
+<section class="slide s7">
+  <div class="hd"><h2 data-step="1">남은 결정 3건</h2><p class="lead" data-step="2"><b>9/15 vs 10/6</b><span class="dot">·</span><b>$300K</b><span class="dot">·</span><b>A+D+E</b></p></div>
+  <div class="dc" style="left:96px" data-step="4" data-gap="0.7"><div class="who"><span>본부장 · 5월 본부 회의</span><span class="tag sm t-open">미확정</span></div>
+    <b class="num">9/15<small>vs</small>10/6</b><h3>출시일</h3><p>캠페인 D-14 · D · D+14 일정의 기준</p></div>
+  <div class="dc" style="left:688px" data-step="4" data-gap="0.7"><div class="who"><span>6월 경영회의</span><span class="tag sm t-open">미확정</span></div>
+    <b class="num">$300K</b><h3>1년차 마케팅 예산·배분안</h3><p>LA 팝업 진행의 전제</p></div>
+  <div class="dc" style="left:1280px" data-step="4" data-gap="0.7"><div class="who"><span>랩시카 최종 선정</span><span class="tag sm t-open">미확정</span></div>
+    <b class="num">$38K</b><h3>크리에이터 A + D + E</h3><p>콘텐츠 1건씩 합산</p></div>
+  <div class="issues" data-step="4" data-gap="0.7">
+    <h4>남은 쟁점</h4>
+    <ul>
+      <li><b>인플루언서 계약</b>크리에이터별 콘텐츠 건수·총비용 · 2차 활용권 · 티저 담당</li>
+      <li><b>초기 리뷰</b>체험단 30개 무상 vs 전환 기준 리뷰 50건</li>
+      <li><b>가격·비용</b>세럼 $24(잠정) vs 바이어 요구 $28 이상 · 팝업 $70K vs 견적 $68K</li>
+      <li><b>성과 지표</b>캠페인 KPI · 숏폼 광고 집행 플랫폼 (목표 수치는 팝업 6,000명뿐)</li>
+    </ul>
+  </div>
+  <div class="src">출처  출시 일정 · 마케팅 예산 · LA 팝업 · 인플루언서 후보 비교 · 미확정 쟁점 · 자료 기준일 2026-04-27, 5~7월 회의 결과 미반영</div>
+</section>
+
+<div class="chrome" aria-label="발표 조작">
+  <button type="button" id="prevBtn" aria-label="이전 장"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" id="nextBtn" aria-label="다음 장"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <span class="page-no" id="pageNo">01 / 08</span>
+  <button type="button" class="fs-btn" id="fsBtn" aria-label="전체 화면 (F)" title="전체 화면 (F)">
+    <svg class="ic-enter" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+    <svg class="ic-exit" viewBox="0 0 24 24"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+  </button>
+</div>
+
+</main>
+</div>
+<script>
+
+/* ===========================================
+   SLIDE PRESENTATION CONTROLLER
+   - 무대 크기 맞춤 + 창 끝까지 채울 여백 계산 (resize·전체 화면 변경 시 다시 계산)
+   - 장 넘김: 방향키·스페이스(Shift+스페이스는 이전)·PageUp/PageDown, 아래 넘김 버튼만.
+     휠·스와이프·화면 클릭 넘김은 없다.
+   - F 키 / 버튼: 전체 화면 켜고 끄기
+   =========================================== */
+class SlidePresentation {
+  constructor() {
+    this.stage = document.getElementById('deckStage');
+    this.slides = [...document.querySelectorAll('.slide')];
+    this.total = this.slides.length;
+    this.current = -1;
+    this.pageNo = document.getElementById('pageNo');
+    this.prevBtn = document.getElementById('prevBtn');
+    this.nextBtn = document.getElementById('nextBtn');
+    this.fsBtn = document.getElementById('fsBtn');
+    this.assignDelays();
+    this.fit();
+    window.addEventListener('resize', () => this.fit());
+    document.addEventListener('fullscreenchange', () => { this.fit(); this.syncFs(); });
+    document.addEventListener('webkitfullscreenchange', () => { this.fit(); this.syncFs(); });
+    this.setupKeys();
+    this.setupButtons();
+    this.go(0);
+  }
+
+  /* data-step(1 제목, 2 핵심 문구, 3 이미지, 4 본문) 순서대로 등장 지연을 매긴다.
+     data-gap이 있으면 앞 요소와의 간격을 그 값(초)으로 둔다 — 마지막 장 결정 카드를 하나씩 띄울 때 사용 */
+  assignDelays() {
+    this.slides.forEach(slide => {
+      const els = [...slide.querySelectorAll('[data-step]')]
+        .map((el, i) => ({ el, i, s: +el.dataset.step }))
+        .sort((a, b) => a.s - b.s || a.i - b.i);
+      let t = 0.12, prev = null;
+      els.forEach(({ el, s }, k) => {
+        if (k > 0) t += el.dataset.gap ? +el.dataset.gap : (s === prev ? 0.12 : 0.32);
+        prev = s;
+        el.style.setProperty('--delay', t.toFixed(2) + 's');
+      });
+    });
+  }
+
+  /* 1920×1080 무대를 창 안에 맞추고, 무대 바깥 여백을 --bx/--by로 넘긴다 */
+  fit() {
+    const vw = window.innerWidth, vh = window.innerHeight;
+    const s = Math.min(vw / 1920, vh / 1080);
+    const x = (vw - 1920 * s) / 2, y = (vh - 1080 * s) / 2;
+    this.stage.style.transform = `translate(${x}px, ${y}px) scale(${s})`;
+    this.stage.style.setProperty('--bx', (x / s + 1) + 'px');
+    this.stage.style.setProperty('--by', (y / s + 1) + 'px');
+  }
+
+  go(index) {
+    const i = Math.max(0, Math.min(index, this.total - 1));
+    if (i === this.current) return;
+    this.slides.forEach(sl => sl.classList.remove('active', 'visible'));
+    const slide = this.slides[i];
+    slide.classList.add('active');
+    void slide.offsetWidth;            /* 애니메이션을 처음부터 다시 */
+    slide.classList.add('visible');
+    this.current = i;
+    const pad = n => String(n).padStart(2, '0');
+    this.pageNo.textContent = `${pad(i + 1)} / ${pad(+this.stage.dataset.total || this.total)}`;
+    this.prevBtn.disabled = i === 0;
+    this.nextBtn.disabled = i === this.total - 1;
+  }
+  next() { this.go(this.current + 1); }
+  prev() { this.go(this.current - 1); }
+
+  setupKeys() {
+    document.addEventListener('keydown', e => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      switch (e.key) {
+        case 'ArrowRight': case 'ArrowDown': case 'PageDown':
+          e.preventDefault(); this.next(); break;
+        case 'ArrowLeft': case 'ArrowUp': case 'PageUp':
+          e.preventDefault(); this.prev(); break;
+        case ' ': case 'Spacebar':
+          e.preventDefault(); e.shiftKey ? this.prev() : this.next(); break;
+        case 'f': case 'F':
+          e.preventDefault(); this.toggleFs(); break;
+      }
+    });
+    /* 버튼에 포커스가 있을 때 스페이스가 버튼까지 눌러 두 번 넘어가지 않게 */
+    document.addEventListener('keyup', e => { if (e.key === ' ') e.preventDefault(); });
+  }
+
+  setupButtons() {
+    const bind = (btn, fn) => btn.addEventListener('click', e => {
+      e.stopPropagation(); fn(); btn.blur();
+    });
+    bind(this.prevBtn, () => this.prev());
+    bind(this.nextBtn, () => this.next());
+    bind(this.fsBtn, () => this.toggleFs());
+  }
+
+  toggleFs() {
+    const d = document, el = d.documentElement;
+    const on = d.fullscreenElement || d.webkitFullscreenElement;
+    const req = on ? (d.exitFullscreen || d.webkitExitFullscreen).call(d)
+                   : (el.requestFullscreen || el.webkitRequestFullscreen).call(el);
+    if (req && req.catch) req.catch(() => {});   /* 브라우저가 거부해도 발표는 계속 */
+  }
+  syncFs() {
+    const on = !!(document.fullscreenElement || document.webkitFullscreenElement);
+    document.body.classList.toggle('is-fs', on);
+    this.fsBtn.setAttribute('aria-label', on ? '전체 화면 끄기 (F)' : '전체 화면 (F)');
+    this.fsBtn.title = on ? '전체 화면 끄기 (F)' : '전체 화면 (F)';
+  }
+}
+window.deck = new SlidePresentation();
+
+</script>
+
+<!--
+근거로 쓴 위키 노트
+- 대상: 랩시카, 온라인 마켓플레이스, 뷰티 편집숍 체인
+- 주제: 타깃 고객, 인플루언서 캠페인, 판매 채널, 마케팅 예산, 출시 일정, LA 팝업, 성분·라벨 규정, 라인업과 가격, 결정사항, 미확정 쟁점
+- 비교: 인플루언서 후보 비교, 경쟁 브랜드 비교, 판매 채널 비교
+- 원본 요약: 2026-03-16 본부장 메일 - 진출 검토 지시 요약, 2026-03-23 타깃·라인업 회의록 요약, 2026-03-30 현지 소비자 설문 결과 요약,
+  2026-04-06 가격·채널 회의록 요약, 2026-04-21 팝업 콘셉트 회의록 요약, 미국 스킨케어 시장 조사 보고서 요약, 경쟁 브랜드 비교 요약,
+  인플루언서 대행사 제안서 요약, 캠페인 이미지 모음 요약
+- 구성: outputs/deck/스토리보드.md
+-->
+</body>
+</html>
